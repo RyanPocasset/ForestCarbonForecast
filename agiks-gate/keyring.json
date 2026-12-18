@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kit": "1.3.0",
+ "site": "forest-carbon-forecast",
+ "build": "bbbc228b0aef9e45",
+ "created": "2026-12-18T15:31:38.725Z",
+ "partners": {
+  "35bd5b208f2206ef0a3df2ad397ffecd167cf998e38c68cb5cbb04c07ad5b7e4": {
+   "salt": "lVaZTNNjg6w7eeMooAa72w==",
+   "iter": 600000,
+   "epk": "EOgca3A1mjsblDttAqEHOiR4y6jUvFJ0sP86q8DY2mA=",
+   "iv": "SZSVBUIIuO7jrd4s",
+   "ct": "R/Or9ZstZHIxpBRry0KgWTZTSsXsOBQyWHI+Qwm8CX/PaXoaemouiVbkNDV9XEBACuyK+k7LX5GhnCmBm3dPvXuJESmKmrQtDCFzXJFEDQ9IdCmQ6w60NMWGpZ6tHiBWuvZZfQPQ06Uz7mwhHdTUULw="
+  },
+  "e152974f061808c6a55db1a998e4045df1f026a1f429b1c13d6de0cc0eb1c93a": {
+   "salt": "w/KVeLvsIsS/wafTRFYjXw==",
+   "iter": 600000,
+   "epk": "CjTjlpbqrJz1AFJt+sl6deCDguWHLZ8AKfnTyCZla1E=",
+   "iv": "qeooS2vaVr279VZe",
+   "ct": "nucDvnqPYNcbj0KRAs0Oy/OZLY7aSHAFbjTvcV2qPY2x7rDoHRelItbY0fRkvqERIbg6trKx9C5dDyf5jQiyXhDM8kWc5WavpxALZAyWw2hBl6HcZ5qkEHLtqVjtSQr5+EGRvHNZ6Oq/wY8FgAy9Jyk="
+  }
+ }
+}
